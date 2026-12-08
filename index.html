@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aldrin Bruto | BAIC Client Advisor</title>
+  <meta name="description" content="BAIC Client Advisor. Message me for models, prices, test drives and financing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#home" class="brand">ALDRIN BRUTO</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#models">Models</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="tag">BAIC Client Advisor</p>
+        <h1>Find the BAIC that fits your road.</h1>
+        <p class="lead">I help you pick the right model, compare payment options and book a test drive, from first message to key handover.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">See all contacts</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="photo.jpg" alt="Portrait of Aldrin Bruto at the BAIC showroom">
+        <span class="glow"></span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Looking for your next dream car? I'm <strong>Aldrin Bruto</strong>, a BAIC Client Advisor ready to help you find the perfect vehicle for your needs and budget. With honest advice, transparent pricing, and personalized service, I'll make your car-buying experience simple, smooth, and hassle-free. <strong>Let's turn your dream drive into reality!</strong></p>
+        </div>
+        <ul class="facts">
+          <li><strong>2 yrs</strong><span>in the auto industry</span></li>
+          <li><strong>BAIC North Edsa</strong><span>Branch</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MODELS -->
+    <section class="section alt" id="models">
+      <h2>Models I sell</h2>
+      <p class="sub">Tap a model to ask me about it. Official price list as of December 2026. Terms and conditions apply.</p>
+      <div class="models" id="modelList"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact me</h2>
+      <p class="sub">Fastest reply is usually Messenger or call.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:+639000000000">
+          <span class="label"> Viber </span>
+          <span class="value">0906-558-0574</span>
+        </a>
+        <a class="contact-card" href="mailto:aldrinbruto.baicnorthedsa@gmail.com">
+          <span class="label">Email</span>
+          <span class="value">aldrinbruto.baicnorthedsa@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://www.facebook.com/profile.php?id=61584497147088" target="_blank" rel="noopener">
+          <span class="label">Facebook</span>
+          <span class="value">Aldrin Bruto</span>
+        </a>
+        <a class="contact-card" href="https://www.instagram.com/ldrndlrs?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">
+          <span class="label">Instagram</span>
+          <span class="value">Aldrin Bruto</span>
+        </a>
+        <a class="contact-card" href="https://www.tiktok.com/@baicnorthedsa.by?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">
+          <span class="label">TikTok</span>
+          <span class="value">BAIC Aldrin Bruto</span>
+        </a>
+        <button class="contact-card copy" id="copyBtn" type="button">
+          <span class="label">Copy my number</span>
+          <span class="value" id="copyText">0906-558-0574</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Aldrin Bruto. BAIC Client Advisor.</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
